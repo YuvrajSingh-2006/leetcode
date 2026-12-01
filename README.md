@@ -144,6 +144,7 @@ i am gonna ride this bike
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/YuvrajSingh-2006/project/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/YuvrajSingh-2006/project/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
