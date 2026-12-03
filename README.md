@@ -41,6 +41,7 @@ i am gonna ride this bike
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
+| [0090-subsets-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/YuvrajSingh-2006/project/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YuvrajSingh-2006/project/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
@@ -163,6 +164,7 @@ i am gonna ride this bike
 | [0039-combination-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/YuvrajSingh-2006/project/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/YuvrajSingh-2006/project/tree/master/0051-n-queens) |
+| [0090-subsets-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0090-subsets-ii) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 ## Breadth-First Search
 |  |
@@ -237,6 +239,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/YuvrajSingh-2006/project/tree/master/0029-divide-two-integers) |
+| [0090-subsets-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0090-subsets-ii) |
 ## Algorithm X
 |  |
 | ------- |
