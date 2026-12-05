@@ -47,6 +47,7 @@ i am gonna ride this bike
 | [0120-triangle](https://github.com/YuvrajSingh-2006/project/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YuvrajSingh-2006/project/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/YuvrajSingh-2006/project/tree/master/0704-binary-search) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
@@ -88,6 +89,7 @@ i am gonna ride this bike
 | ------- |
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -114,6 +116,7 @@ i am gonna ride this bike
 | [0036-valid-sudoku](https://github.com/YuvrajSingh-2006/project/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -264,5 +267,22 @@ i am gonna ride this bike
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
