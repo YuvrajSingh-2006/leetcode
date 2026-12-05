@@ -38,6 +38,7 @@ i am gonna ride this bike
 | [0040-combination-sum-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/YuvrajSingh-2006/project/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/YuvrajSingh-2006/project/tree/master/0051-n-queens) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
@@ -85,6 +86,7 @@ i am gonna ride this bike
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -110,6 +112,7 @@ i am gonna ride this bike
 | ------- |
 | [0013-roman-to-integer](https://github.com/YuvrajSingh-2006/project/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/YuvrajSingh-2006/project/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
@@ -158,6 +161,7 @@ i am gonna ride this bike
 | [0020-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/YuvrajSingh-2006/project/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/YuvrajSingh-2006/project/tree/master/0072-edit-distance) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
