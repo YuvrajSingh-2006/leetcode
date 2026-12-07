@@ -82,6 +82,7 @@ i am gonna ride this bike
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YuvrajSingh-2006/project/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/YuvrajSingh-2006/project/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -167,6 +168,7 @@ i am gonna ride this bike
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/YuvrajSingh-2006/project/tree/master/0072-edit-distance) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/YuvrajSingh-2006/project/tree/master/3498-reverse-degree-of-a-string) |
 ## Backtracking
@@ -214,6 +216,7 @@ i am gonna ride this bike
 | ------- |
 | [0011-container-with-most-water](https://github.com/YuvrajSingh-2006/project/tree/master/0011-container-with-most-water) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/YuvrajSingh-2006/project/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Database
