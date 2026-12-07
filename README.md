@@ -184,6 +184,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 ## Simulation
 |  |
@@ -196,16 +197,19 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
