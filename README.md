@@ -23,6 +23,7 @@ i am gonna ride this bike
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/YuvrajSingh-2006/project/tree/master/0069-sqrtx) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/YuvrajSingh-2006/project/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/YuvrajSingh-2006/project/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -52,6 +53,7 @@ i am gonna ride this bike
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/YuvrajSingh-2006/project/tree/master/0704-binary-search) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/YuvrajSingh-2006/project/tree/master/2073-time-needed-to-buy-tickets) |
@@ -93,6 +95,7 @@ i am gonna ride this bike
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -282,12 +285,14 @@ i am gonna ride this bike
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -301,4 +306,13 @@ i am gonna ride this bike
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
