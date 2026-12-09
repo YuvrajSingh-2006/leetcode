@@ -107,6 +107,7 @@ i am gonna ride this bike
 | [0021-merge-two-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/YuvrajSingh-2006/project/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YuvrajSingh-2006/project/tree/master/0025-reverse-nodes-in-k-group) |
+| [0206-reverse-linked-list](https://github.com/YuvrajSingh-2006/project/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -115,6 +116,7 @@ i am gonna ride this bike
 | [0024-swap-nodes-in-pairs](https://github.com/YuvrajSingh-2006/project/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YuvrajSingh-2006/project/tree/master/0025-reverse-nodes-in-k-group) |
 | [0060-permutation-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0060-permutation-sequence) |
+| [0206-reverse-linked-list](https://github.com/YuvrajSingh-2006/project/tree/master/0206-reverse-linked-list) |
 ## Hash Table
 |  |
 | ------- |
