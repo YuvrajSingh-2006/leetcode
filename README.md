@@ -107,6 +107,7 @@ i am gonna ride this bike
 | [0002-add-two-numbers](https://github.com/YuvrajSingh-2006/project/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/YuvrajSingh-2006/project/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/YuvrajSingh-2006/project/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YuvrajSingh-2006/project/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/YuvrajSingh-2006/project/tree/master/0206-reverse-linked-list) |
@@ -290,6 +291,7 @@ i am gonna ride this bike
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
@@ -298,6 +300,7 @@ i am gonna ride this bike
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
@@ -331,4 +334,12 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
