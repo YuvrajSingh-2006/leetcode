@@ -1,32 +1,31 @@
 class MedianFinder {
-    PriorityQueue<Integer> small;
-    PriorityQueue<Integer> large;
+    PriorityQueue<Integer> minHeap;
+    PriorityQueue<Integer> maxHeap;
 
     public MedianFinder() {
-        small = new PriorityQueue<>(Collections.reverseOrder());
-        large = new PriorityQueue<>();
+        minHeap = new PriorityQueue<>();
+        maxHeap = new PriorityQueue<>((a,b) -> b - a);
     }
     
     public void addNum(int num) {
-        small.add(num);
-        large.add(small.poll());
-        if(large.size() > small.size()){
-            small.add(large.poll());
-        }
-    }
-    
-    public double findMedian() {
-        if(small.size() > large.size()){
-            return small.peek();
+
+        maxHeap.offer(num);
+        
+        if (!minHeap.isEmpty() && maxHeap.peek() > minHeap.peek()) {
+            minHeap.offer(maxHeap.poll());
         }
 
-        return (small.peek() + large.peek())/2.0;
+
+        if (maxHeap.size() > minHeap.size() + 1) {
+            minHeap.offer(maxHeap.poll());
+        } else if (minHeap.size() > maxHeap.size()) {
+            maxHeap.offer(minHeap.poll());
+        }
+    } 
+    public double findMedian() {
+        if (maxHeap.size() == minHeap.size()) {
+            return ((long) maxHeap.peek() + minHeap.peek()) / 2.0;
+        }
+        return (double) maxHeap.peek()/1.0;
     }
 }
-
-/**
- * Your MedianFinder object will be instantiated and called as such:
- * MedianFinder obj = new MedianFinder();
- * obj.addNum(num);
- * double param_2 = obj.findMedian();
- */
