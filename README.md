@@ -95,6 +95,7 @@ i am gonna ride this bike
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
+| [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
@@ -144,6 +145,7 @@ i am gonna ride this bike
 | [0019-remove-nth-node-from-end-of-list](https://github.com/YuvrajSingh-2006/project/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/YuvrajSingh-2006/project/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
+| [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 ## Stack
 |  |
 | ------- |
@@ -289,6 +291,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -320,4 +323,12 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
+## Design
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
