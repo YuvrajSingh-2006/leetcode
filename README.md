@@ -41,6 +41,7 @@ i am gonna ride this bike
 | [0046-permutations](https://github.com/YuvrajSingh-2006/project/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/YuvrajSingh-2006/project/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
@@ -79,6 +80,7 @@ i am gonna ride this bike
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/YuvrajSingh-2006/project/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/YuvrajSingh-2006/project/tree/master/0072-edit-distance) |
@@ -303,6 +305,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
