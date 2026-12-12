@@ -52,6 +52,7 @@ i am gonna ride this bike
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/YuvrajSingh-2006/project/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/YuvrajSingh-2006/project/tree/master/0704-binary-search) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
@@ -132,6 +133,7 @@ i am gonna ride this bike
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/YuvrajSingh-2006/project/tree/master/0560-subarray-sum-equals-k) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -266,6 +268,7 @@ i am gonna ride this bike
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/YuvrajSingh-2006/project/tree/master/0560-subarray-sum-equals-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Combinatorics
 |  |
