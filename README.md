@@ -160,6 +160,7 @@ i am gonna ride this bike
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
+| [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YuvrajSingh-2006/project/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -337,6 +338,7 @@ i am gonna ride this bike
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 ## Data Stream
 |  |
