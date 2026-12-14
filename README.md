@@ -51,6 +51,7 @@ i am gonna ride this bike
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/YuvrajSingh-2006/project/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
@@ -147,6 +148,7 @@ i am gonna ride this bike
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/YuvrajSingh-2006/project/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/YuvrajSingh-2006/project/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/YuvrajSingh-2006/project/tree/master/0567-permutation-in-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/YuvrajSingh-2006/project/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -266,6 +268,7 @@ i am gonna ride this bike
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/YuvrajSingh-2006/project/tree/master/2073-time-needed-to-buy-tickets) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YuvrajSingh-2006/project/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Segment Tree
@@ -275,6 +278,7 @@ i am gonna ride this bike
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YuvrajSingh-2006/project/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Prefix Sum
 |  |
@@ -311,6 +315,7 @@ i am gonna ride this bike
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
@@ -366,4 +371,8 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
