@@ -22,6 +22,7 @@ i am gonna ride this bike
 | [0062-unique-paths](https://github.com/YuvrajSingh-2006/project/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/YuvrajSingh-2006/project/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -49,6 +50,7 @@ i am gonna ride this bike
 | [0120-triangle](https://github.com/YuvrajSingh-2006/project/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YuvrajSingh-2006/project/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
@@ -169,6 +171,7 @@ i am gonna ride this bike
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
