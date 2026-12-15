@@ -45,6 +45,7 @@ i am gonna ride this bike
 | [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
+| [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/YuvrajSingh-2006/project/tree/master/0120-triangle) |
@@ -171,6 +172,7 @@ i am gonna ride this bike
 | [0020-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
@@ -182,6 +184,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
 | [0739-daily-temperatures](https://github.com/YuvrajSingh-2006/project/tree/master/0739-daily-temperatures) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YuvrajSingh-2006/project/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -380,5 +383,6 @@ i am gonna ride this bike
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
