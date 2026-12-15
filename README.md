@@ -58,6 +58,7 @@ i am gonna ride this bike
 | [0560-subarray-sum-equals-k](https://github.com/YuvrajSingh-2006/project/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/YuvrajSingh-2006/project/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/YuvrajSingh-2006/project/tree/master/0739-daily-temperatures) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -174,6 +175,7 @@ i am gonna ride this bike
 | [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/YuvrajSingh-2006/project/tree/master/0739-daily-temperatures) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YuvrajSingh-2006/project/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
@@ -181,6 +183,7 @@ i am gonna ride this bike
 | ------- |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
+| [0739-daily-temperatures](https://github.com/YuvrajSingh-2006/project/tree/master/0739-daily-temperatures) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YuvrajSingh-2006/project/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Matrix
 |  |
