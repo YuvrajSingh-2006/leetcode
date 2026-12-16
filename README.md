@@ -45,6 +45,7 @@ i am gonna ride this bike
 | [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/YuvrajSingh-2006/project/tree/master/0074-search-a-2d-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0090-subsets-ii) |
@@ -79,6 +80,7 @@ i am gonna ride this bike
 | ------- |
 | [0035-search-insert-position](https://github.com/YuvrajSingh-2006/project/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/YuvrajSingh-2006/project/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/YuvrajSingh-2006/project/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/YuvrajSingh-2006/project/tree/master/0704-binary-search) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -197,6 +199,7 @@ i am gonna ride this bike
 | ------- |
 | [0036-valid-sudoku](https://github.com/YuvrajSingh-2006/project/tree/master/0036-valid-sudoku) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/YuvrajSingh-2006/project/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
 ## String
 |  |
