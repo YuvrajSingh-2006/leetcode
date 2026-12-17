@@ -126,6 +126,7 @@ i am gonna ride this bike
 | [0024-swap-nodes-in-pairs](https://github.com/YuvrajSingh-2006/project/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YuvrajSingh-2006/project/tree/master/0025-reverse-nodes-in-k-group) |
 | [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/YuvrajSingh-2006/project/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/YuvrajSingh-2006/project/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -135,6 +136,7 @@ i am gonna ride this bike
 | [0024-swap-nodes-in-pairs](https://github.com/YuvrajSingh-2006/project/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YuvrajSingh-2006/project/tree/master/0025-reverse-nodes-in-k-group) |
 | [0060-permutation-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0060-permutation-sequence) |
+| [0143-reorder-list](https://github.com/YuvrajSingh-2006/project/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/YuvrajSingh-2006/project/tree/master/0206-reverse-linked-list) |
 ## Hash Table
 |  |
@@ -173,6 +175,7 @@ i am gonna ride this bike
 | [0027-remove-element](https://github.com/YuvrajSingh-2006/project/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/YuvrajSingh-2006/project/tree/master/0143-reorder-list) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/YuvrajSingh-2006/project/tree/master/0567-permutation-in-string) |
 ## Stack
@@ -183,6 +186,7 @@ i am gonna ride this bike
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
+| [0143-reorder-list](https://github.com/YuvrajSingh-2006/project/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/YuvrajSingh-2006/project/tree/master/0682-baseball-game) |
