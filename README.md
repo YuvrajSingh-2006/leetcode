@@ -63,6 +63,7 @@ i am gonna ride this bike
 | [0739-daily-temperatures](https://github.com/YuvrajSingh-2006/project/tree/master/0739-daily-temperatures) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [0853-car-fleet](https://github.com/YuvrajSingh-2006/project/tree/master/0853-car-fleet) |
+| [0875-koko-eating-bananas](https://github.com/YuvrajSingh-2006/project/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -82,6 +83,7 @@ i am gonna ride this bike
 | [0069-sqrtx](https://github.com/YuvrajSingh-2006/project/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/YuvrajSingh-2006/project/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/YuvrajSingh-2006/project/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/YuvrajSingh-2006/project/tree/master/0875-koko-eating-bananas) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Dynamic Programming
