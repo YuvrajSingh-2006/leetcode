@@ -125,6 +125,7 @@ i am gonna ride this bike
 | [0023-merge-k-sorted-lists](https://github.com/YuvrajSingh-2006/project/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/YuvrajSingh-2006/project/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YuvrajSingh-2006/project/tree/master/0025-reverse-nodes-in-k-group) |
+| [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/YuvrajSingh-2006/project/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -144,6 +145,7 @@ i am gonna ride this bike
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/YuvrajSingh-2006/project/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/YuvrajSingh-2006/project/tree/master/0560-subarray-sum-equals-k) |
@@ -170,6 +172,7 @@ i am gonna ride this bike
 | [0019-remove-nth-node-from-end-of-list](https://github.com/YuvrajSingh-2006/project/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/YuvrajSingh-2006/project/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
+| [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/YuvrajSingh-2006/project/tree/master/0567-permutation-in-string) |
 ## Stack
@@ -394,4 +397,8 @@ i am gonna ride this bike
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/YuvrajSingh-2006/project/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
