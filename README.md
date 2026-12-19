@@ -254,6 +254,7 @@ i am gonna ride this bike
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
@@ -261,6 +262,7 @@ i am gonna ride this bike
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
@@ -268,6 +270,7 @@ i am gonna ride this bike
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
@@ -405,4 +408,8 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
