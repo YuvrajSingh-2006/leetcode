@@ -260,6 +260,7 @@ i am gonna ride this bike
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -268,6 +269,7 @@ i am gonna ride this bike
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -276,6 +278,7 @@ i am gonna ride this bike
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -414,4 +417,5 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 <!---LeetCode Topics End-->
