@@ -98,6 +98,7 @@ i am gonna ride this bike
 | [0085-maximal-rectangle](https://github.com/YuvrajSingh-2006/project/tree/master/0085-maximal-rectangle) |
 | [0120-triangle](https://github.com/YuvrajSingh-2006/project/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YuvrajSingh-2006/project/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/YuvrajSingh-2006/project/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -259,6 +260,7 @@ i am gonna ride this bike
 | [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -268,6 +270,7 @@ i am gonna ride this bike
 | [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -277,6 +280,7 @@ i am gonna ride this bike
 | [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Bracket Sequences
@@ -418,4 +422,8 @@ i am gonna ride this bike
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
