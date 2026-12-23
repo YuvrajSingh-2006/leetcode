@@ -225,6 +225,7 @@ i am gonna ride this bike
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/YuvrajSingh-2006/project/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/YuvrajSingh-2006/project/tree/master/0076-minimum-window-substring) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0567-permutation-in-string](https://github.com/YuvrajSingh-2006/project/tree/master/0567-permutation-in-string) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -245,6 +246,7 @@ i am gonna ride this bike
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 ## Simulation
 |  |
@@ -263,6 +265,7 @@ i am gonna ride this bike
 | [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -273,6 +276,7 @@ i am gonna ride this bike
 | [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -283,6 +287,7 @@ i am gonna ride this bike
 | [0124-binary-tree-maximum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -392,6 +397,7 @@ i am gonna ride this bike
 | ------- |
 | [0155-min-stack](https://github.com/YuvrajSingh-2006/project/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Data Stream
 |  |
 | ------- |
