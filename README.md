@@ -251,6 +251,7 @@ i am gonna ride this bike
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/YuvrajSingh-2006/project/tree/master/0417-pacific-atlantic-water-flow) |
+| [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
 ## Simulation
 |  |
@@ -283,6 +284,7 @@ i am gonna ride this bike
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuvrajSingh-2006/project/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/YuvrajSingh-2006/project/tree/master/0417-pacific-atlantic-water-flow) |
+| [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/YuvrajSingh-2006/project/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -366,6 +368,7 @@ i am gonna ride this bike
 | [0239-sliding-window-maximum](https://github.com/YuvrajSingh-2006/project/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/YuvrajSingh-2006/project/tree/master/0347-top-k-frequent-elements) |
+| [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/YuvrajSingh-2006/project/tree/master/0973-k-closest-points-to-origin) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YuvrajSingh-2006/project/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
@@ -442,8 +445,17 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0210-course-schedule-ii) |
+| [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
 ## Topological Sort
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0210-course-schedule-ii) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
