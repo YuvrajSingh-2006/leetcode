@@ -149,6 +149,7 @@ i am gonna ride this bike
 | [0036-valid-sudoku](https://github.com/YuvrajSingh-2006/project/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/YuvrajSingh-2006/project/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/YuvrajSingh-2006/project/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/YuvrajSingh-2006/project/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/YuvrajSingh-2006/project/tree/master/0141-linked-list-cycle) |
@@ -227,6 +228,7 @@ i am gonna ride this bike
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/YuvrajSingh-2006/project/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/YuvrajSingh-2006/project/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/YuvrajSingh-2006/project/tree/master/0127-word-ladder) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0567-permutation-in-string](https://github.com/YuvrajSingh-2006/project/tree/master/0567-permutation-in-string) |
 | [1096-brace-expansion-ii](https://github.com/YuvrajSingh-2006/project/tree/master/1096-brace-expansion-ii) |
@@ -247,6 +249,7 @@ i am gonna ride this bike
 | ------- |
 | [0100-same-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/YuvrajSingh-2006/project/tree/master/0127-word-ladder) |
 | [0210-course-schedule-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/YuvrajSingh-2006/project/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -458,4 +461,8 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/YuvrajSingh-2006/project/tree/master/0743-network-delay-time) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/YuvrajSingh-2006/project/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
