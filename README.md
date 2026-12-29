@@ -43,6 +43,7 @@ i am gonna ride this bike
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/YuvrajSingh-2006/project/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/YuvrajSingh-2006/project/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/YuvrajSingh-2006/project/tree/master/0074-search-a-2d-matrix) |
@@ -93,6 +94,7 @@ i am gonna ride this bike
 | [0032-longest-valid-parentheses](https://github.com/YuvrajSingh-2006/project/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/YuvrajSingh-2006/project/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/YuvrajSingh-2006/project/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/YuvrajSingh-2006/project/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/YuvrajSingh-2006/project/tree/master/0072-edit-distance) |
@@ -308,6 +310,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/YuvrajSingh-2006/project/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/YuvrajSingh-2006/project/tree/master/0055-jump-game) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/YuvrajSingh-2006/project/tree/master/3946-maximum-number-of-items-from-sale-i) |
