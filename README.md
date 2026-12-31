@@ -54,6 +54,7 @@ i am gonna ride this bike
 | [0120-triangle](https://github.com/YuvrajSingh-2006/project/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YuvrajSingh-2006/project/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/YuvrajSingh-2006/project/tree/master/0128-longest-consecutive-sequence) |
+| [0134-gas-station](https://github.com/YuvrajSingh-2006/project/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YuvrajSingh-2006/project/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
@@ -316,6 +317,7 @@ i am gonna ride this bike
 | [0011-container-with-most-water](https://github.com/YuvrajSingh-2006/project/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/YuvrajSingh-2006/project/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/YuvrajSingh-2006/project/tree/master/0055-jump-game) |
+| [0134-gas-station](https://github.com/YuvrajSingh-2006/project/tree/master/0134-gas-station) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/YuvrajSingh-2006/project/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0781-rabbits-in-forest](https://github.com/YuvrajSingh-2006/project/tree/master/0781-rabbits-in-forest) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/YuvrajSingh-2006/project/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
