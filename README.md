@@ -45,6 +45,7 @@ i am gonna ride this bike
 | [0051-n-queens](https://github.com/YuvrajSingh-2006/project/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/YuvrajSingh-2006/project/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/YuvrajSingh-2006/project/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/YuvrajSingh-2006/project/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/YuvrajSingh-2006/project/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/YuvrajSingh-2006/project/tree/master/0074-search-a-2d-matrix) |
@@ -116,6 +117,7 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/YuvrajSingh-2006/project/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuvrajSingh-2006/project/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/YuvrajSingh-2006/project/tree/master/0217-contains-duplicate) |
 | [0295-find-median-from-data-stream](https://github.com/YuvrajSingh-2006/project/tree/master/0295-find-median-from-data-stream) |
@@ -480,4 +482,8 @@ i am gonna ride this bike
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/YuvrajSingh-2006/project/tree/master/0127-word-ladder) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/YuvrajSingh-2006/project/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
